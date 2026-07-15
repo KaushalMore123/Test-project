@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace JobPortalApi.Model.SkillmuniJob;
+
+public partial class tbl_role_mapping
+{
+    public int id { get; set; }
+
+    public int? role_id { get; set; }
+
+    public int? job_id { get; set; }
+
+    public string? other { get; set; }
+
+    public string? status { get; set; }
+}
